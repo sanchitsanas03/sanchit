@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Portfolio Content Manager</title>
+<link rel="stylesheet" href="assets/css/admin.css">
+</head>
+<body>
+<header>
+  <h1>Content Manager</h1>
+  <div class="bar">
+    <button id="preview" type="button">Preview draft</button>
+    <button id="export" type="button" class="primary">Download content.js</button>
+    <label class="file">Import content.js<input id="import" type="file" accept=".js,.json"></label>
+    <button id="reset" type="button">Discard draft</button>
+  </div>
+  <p id="status" role="status"></p>
+</header>
+<main>
+  <p class="note">Edits save as a draft in this browser only. To publish: download <b>content.js</b>, replace <b>content/content.js</b> in your website folder, run <b>node build.js</b> if you can, then upload. Leave a field empty if you don't have it yet.</p>
+  <form id="editor"></form>
+</main>
+<script src="content/content.js"></script>
+<script src="assets/js/admin.js"></script>
+</body>
+</html>
